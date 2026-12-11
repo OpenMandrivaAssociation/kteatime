@@ -32,6 +32,7 @@ BuildRequires:	cmake(KF6Notifications)
 BuildRequires:	cmake(KF6NotifyConfig)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6XmlGui)
+BuildRequires:	cmake(KF6GuiAddons)
 BuildRequires:	cmake(KF6WidgetsAddons)
 BuildRequires:	cmake(KF6StatusNotifierItem)
 BuildRequires:	cmake(Qt6Core)
@@ -52,3 +53,4 @@ System tray applet that makes sure your tea doesn't get too strong.
 %{_iconsdir}/hicolor/*/apps/kteatime.*
 %{_datadir}/metainfo/*.xml
 %{_datadir}/knotifications6/*.notifyrc
+%{_datadir}/config.kcfg/kteatimesettings.kcfg
